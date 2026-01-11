@@ -1,0 +1,157 @@
+/* ===== General Styles ===== */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background: #f2f4f8;
+    color: #333;
+}
+
+/* ===== Header & Navigation ===== */
+header {
+    background: linear-gradient(90deg, #0a3d62, #1e90ff);
+    color: white;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h2 {
+    margin: 0;
+    letter-spacing: 1px;
+}
+
+nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s, border-bottom 0.3s;
+}
+
+nav a:hover {
+    color: #ffd32a;
+    border-bottom: 2px solid #ffd32a;
+}
+
+/* ===== Hero Section (Home Page) ===== */
+.hero {
+    text-align: center;
+    padding: 80px 20px;
+    background: linear-gradient(
+        rgba(30,144,255,0.8),
+        rgba(10,61,98,0.9)
+    );
+    color: white;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 18px;
+}
+
+/* ===== Section Styling ===== */
+section {
+    background: white;
+    margin: 30px auto;
+    padding: 30px;
+    width: 80%;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+section h2 {
+    color: #0a3d62;
+    margin-bottom: 15px;
+}
+
+/* ===== Product Page ===== */
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    padding: 8px 0;
+    font-size: 16px;
+}
+
+ul li::before {
+    content: "✔ ";
+    color: #1e90ff;
+    font-weight: bold;
+}
+
+strong {
+    color: #e84118;
+    font-size: 18px;
+}
+
+/* ===== Contact Form ===== */
+form {
+    max-width: 400px;
+    margin: auto;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    border-color: #1e90ff;
+}
+
+button {
+    background: #1e90ff;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: background 0.3s, transform 0.2s;
+}
+
+button:hover {
+    background: #0a3d62;
+    transform: scale(1.05);
+}
+
+/* ===== Footer ===== */
+footer {
+    background: #0a3d62;
+    color: white;
+    text-align: center;
+    padding: 12px;
+    margin-top: 40px;
+    font-size: 14px;
+}
+
+/* ===== Responsive Design ===== */
+@media (max-width: 768px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        margin-top: 10px;
+    }
+
+    section {
+        width: 90%;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
